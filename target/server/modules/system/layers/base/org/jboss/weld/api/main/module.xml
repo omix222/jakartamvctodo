@@ -6,7 +6,7 @@
 <module name="org.jboss.weld.api" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="weld-api-5.0.SP3.jar"/>
+        <resource-root path="weld-api-6.0.Final.jar"/>
     </resources>
 
     <dependencies>

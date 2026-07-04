@@ -14,7 +14,7 @@
     </exports>
 
     <resources>
-        <resource-root path="wildfly-domain-management-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-domain-management-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

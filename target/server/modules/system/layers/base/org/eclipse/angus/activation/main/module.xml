@@ -9,7 +9,7 @@
     </properties>
     
     <resources>
-        <resource-root path="angus-activation-2.0.2.jar"/>
+        <resource-root path="angus-activation-2.0.3.jar"/>
     </resources>
 
     <dependencies>

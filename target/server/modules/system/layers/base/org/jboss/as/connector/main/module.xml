@@ -15,7 +15,7 @@
     </exports>
 
     <resources>
-        <resource-root path="wildfly-connector-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-connector-40.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

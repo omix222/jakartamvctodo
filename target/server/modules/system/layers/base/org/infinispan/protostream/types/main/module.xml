@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="protostream-types-5.0.13.Final.jar"/>
+        <resource-root path="protostream-types-6.0.7.jar"/>
     </resources>
 
     <dependencies>

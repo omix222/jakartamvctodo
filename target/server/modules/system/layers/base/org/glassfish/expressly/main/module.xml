@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="expressly-5.0.0.jar"/>
+        <resource-root path="expressly-6.0.0.jar"/>
     </resources>
     <dependencies>
             <module name="java.desktop"/>

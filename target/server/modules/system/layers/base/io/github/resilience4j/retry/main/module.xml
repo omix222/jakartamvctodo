@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="resilience4j-retry-2.2.0.jar"/>
+        <resource-root path="resilience4j-retry-2.3.0.jar"/>
     </resources>
 
     <dependencies>

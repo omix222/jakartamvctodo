@@ -5,7 +5,7 @@
   -->
 <module name="com.fasterxml.jackson.datatype.jackson-datatype-jdk8" xmlns="urn:jboss:module:1.9">
      <resources>
-        <resource-root path="jackson-datatype-jdk8-2.18.3.jar"/>
+        <resource-root path="jackson-datatype-jdk8-2.21.3.jar"/>
     </resources>
 
     <dependencies>

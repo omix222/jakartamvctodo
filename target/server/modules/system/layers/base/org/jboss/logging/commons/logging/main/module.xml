@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="commons-logging-jboss-logging-1.0.0.Final.jar"/>
+        <resource-root path="commons-logging-jboss-logging-2.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

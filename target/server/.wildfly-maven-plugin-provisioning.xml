@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 
-<installation xmlns="urn:jboss:galleon:provisioning:3.0">
-    <feature-pack location="org.wildfly:wildfly-galleon-pack:36.0.1.Final">
+<installation xmlns="urn:jboss:galleon:provisioning:4.0">
+    <feature-pack location="org.wildfly:wildfly-galleon-pack:40.0.0.Final">
         <default-configs inherit="false"/>
         <packages inherit="false"/>
     </feature-pack>

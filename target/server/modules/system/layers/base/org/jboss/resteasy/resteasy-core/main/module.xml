@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="resteasy-core-6.2.12.Final.jar"/>
+        <resource-root path="resteasy-core-7.0.2.Final.jar"/>
     </resources>
 
     <dependencies>

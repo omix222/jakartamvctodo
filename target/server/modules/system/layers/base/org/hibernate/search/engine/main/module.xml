@@ -8,8 +8,8 @@
 <module name="org.hibernate.search.engine" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="hibernate-search-util-common-7.2.3.Final.jar"/>
-        <resource-root path="hibernate-search-engine-7.2.3.Final.jar"/>
+        <resource-root path="hibernate-search-util-common-8.3.0.Final.jar"/>
+        <resource-root path="hibernate-search-engine-8.3.0.Final.jar"/>
     </resources>
 
     <dependencies>

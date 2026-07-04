@@ -10,8 +10,8 @@
     </properties>
 
     <resources>
-        <resource-root path="infinispan-cachestore-jdbc-common-15.1.7.Final.jar"/>
-        <resource-root path="infinispan-cachestore-jdbc-15.1.7.Final.jar"/>
+        <resource-root path="infinispan-cachestore-jdbc-common-16.0.11.jar"/>
+        <resource-root path="infinispan-cachestore-jdbc-16.0.11.jar"/>
     </resources>
 
     <dependencies>

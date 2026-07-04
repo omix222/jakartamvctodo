@@ -16,7 +16,7 @@
     <dependency>
       <groupId>com.fasterxml</groupId>
       <artifactId>classmate</artifactId>
-      <version>1.5.1</version>
+      <version>1.7.1</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -28,7 +28,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-annotations</artifactId>
-      <version>2.18.3</version>
+      <version>2.21</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -40,7 +40,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-core</artifactId>
-      <version>2.18.3</version>
+      <version>2.21.3</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -52,7 +52,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>
-      <version>2.18.3</version>
+      <version>2.21.3</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -76,7 +76,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.datatype</groupId>
       <artifactId>jackson-datatype-jdk8</artifactId>
-      <version>2.18.3</version>
+      <version>2.21.3</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -88,7 +88,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.datatype</groupId>
       <artifactId>jackson-datatype-jsr310</artifactId>
-      <version>2.18.3</version>
+      <version>2.21.3</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -100,7 +100,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.jakarta.rs</groupId>
       <artifactId>jackson-jakarta-rs-base</artifactId>
-      <version>2.18.3</version>
+      <version>2.21.3</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -112,7 +112,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.jakarta.rs</groupId>
       <artifactId>jackson-jakarta-rs-json-provider</artifactId>
-      <version>2.18.3</version>
+      <version>2.21.3</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -124,7 +124,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.module</groupId>
       <artifactId>jackson-module-jakarta-xmlbind-annotations</artifactId>
-      <version>2.18.3</version>
+      <version>2.21.3</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -148,7 +148,7 @@
     <dependency>
       <groupId>com.github.ben-manes.caffeine</groupId>
       <artifactId>caffeine</artifactId>
-      <version>3.2.0</version>
+      <version>3.2.4</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -238,6 +238,18 @@
       </licenses>
     </dependency>
     <dependency>
+      <groupId>com.google.errorprone</groupId>
+      <artifactId>error_prone_annotations</artifactId>
+      <version>Not Installed</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
       <groupId>com.google.guava</groupId>
       <artifactId>failureaccess</artifactId>
       <version>1.0.3</version>
@@ -276,7 +288,7 @@
     <dependency>
       <groupId>com.h2database</groupId>
       <artifactId>h2</artifactId>
-      <version>2.2.224</version>
+      <version>2.4.240</version>
       <licenses>
         <license>
           <name>Mozilla Public License 2.0</name>
@@ -326,18 +338,6 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>com.squareup</groupId>
-      <artifactId>protoparser</artifactId>
-      <version>4.0.3</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
       <groupId>com.sun.istack</groupId>
       <artifactId>istack-commons-runtime</artifactId>
       <version>4.1.2</version>
@@ -364,7 +364,7 @@
     <dependency>
       <groupId>com.sun.xml.bind.external</groupId>
       <artifactId>relaxng-datatype</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -376,7 +376,7 @@
     <dependency>
       <groupId>com.sun.xml.bind.external</groupId>
       <artifactId>rngom</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -429,7 +429,7 @@
     <dependency>
       <groupId>commons-cli</groupId>
       <artifactId>commons-cli</artifactId>
-      <version>1.9.0</version>
+      <version>1.11.0</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -547,7 +547,7 @@
     <dependency>
       <groupId>io.github.resilience4j</groupId>
       <artifactId>resilience4j-core</artifactId>
-      <version>2.2.0</version>
+      <version>2.3.0</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -559,7 +559,7 @@
     <dependency>
       <groupId>io.github.resilience4j</groupId>
       <artifactId>resilience4j-retry</artifactId>
-      <version>2.2.0</version>
+      <version>2.3.0</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -571,7 +571,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-buffer</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -583,7 +583,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-codec</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -595,7 +595,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-codec-dns</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -631,7 +631,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-common</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -643,7 +643,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-handler</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -667,7 +667,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-resolver</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -679,7 +679,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-resolver-dns</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -691,7 +691,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-transport</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -703,7 +703,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-transport-classes-epoll</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -715,7 +715,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-transport-classes-kqueue</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -727,7 +727,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-transport-native-epoll</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -739,7 +739,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-transport-native-kqueue</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -751,7 +751,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-transport-native-unix-common</artifactId>
-      <version>4.1.119.Final</version>
+      <version>4.1.133.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -775,7 +775,7 @@
     <dependency>
       <groupId>io.reactivex.rxjava3</groupId>
       <artifactId>rxjava</artifactId>
-      <version>3.1.10</version>
+      <version>3.1.12</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -787,7 +787,79 @@
     <dependency>
       <groupId>io.smallrye</groupId>
       <artifactId>jandex</artifactId>
-      <version>3.2.7</version>
+      <version>3.5.3</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>io.smallrye.common</groupId>
+      <artifactId>smallrye-common-constraint</artifactId>
+      <version>2.17.1</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>io.smallrye.common</groupId>
+      <artifactId>smallrye-common-cpu</artifactId>
+      <version>2.17.1</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>io.smallrye.common</groupId>
+      <artifactId>smallrye-common-expression</artifactId>
+      <version>2.17.1</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>io.smallrye.common</groupId>
+      <artifactId>smallrye-common-function</artifactId>
+      <version>2.17.1</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>io.smallrye.common</groupId>
+      <artifactId>smallrye-common-net</artifactId>
+      <version>2.17.1</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>io.smallrye.common</groupId>
+      <artifactId>smallrye-common-os</artifactId>
+      <version>2.17.1</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -799,7 +871,7 @@
     <dependency>
       <groupId>io.smallrye.reactive</groupId>
       <artifactId>mutiny</artifactId>
-      <version>2.7.0</version>
+      <version>3.1.1</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -811,7 +883,7 @@
     <dependency>
       <groupId>io.undertow</groupId>
       <artifactId>undertow-core</artifactId>
-      <version>2.3.18.Final</version>
+      <version>2.4.1.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -821,9 +893,9 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>io.undertow</groupId>
+      <groupId>io.undertow.ee</groupId>
       <artifactId>undertow-servlet</artifactId>
-      <version>2.3.18.Final</version>
+      <version>2.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -833,9 +905,9 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>io.undertow</groupId>
-      <artifactId>undertow-websockets-jsr</artifactId>
-      <version>2.3.18.Final</version>
+      <groupId>io.undertow.ee</groupId>
+      <artifactId>undertow-websockets</artifactId>
+      <version>2.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -847,7 +919,7 @@
     <dependency>
       <groupId>io.undertow.jastow</groupId>
       <artifactId>jastow</artifactId>
-      <version>2.2.8.Final</version>
+      <version>2.3.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -859,7 +931,7 @@
     <dependency>
       <groupId>jakarta.activation</groupId>
       <artifactId>jakarta.activation-api</artifactId>
-      <version>2.1.3</version>
+      <version>2.1.4</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -871,7 +943,7 @@
     <dependency>
       <groupId>jakarta.annotation</groupId>
       <artifactId>jakarta.annotation-api</artifactId>
-      <version>2.1.1</version>
+      <version>3.0.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -888,7 +960,7 @@
     <dependency>
       <groupId>jakarta.authentication</groupId>
       <artifactId>jakarta.authentication-api</artifactId>
-      <version>3.0.0</version>
+      <version>3.1.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -905,7 +977,7 @@
     <dependency>
       <groupId>jakarta.authorization</groupId>
       <artifactId>jakarta.authorization-api</artifactId>
-      <version>2.1.0</version>
+      <version>3.0.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -963,7 +1035,19 @@
     <dependency>
       <groupId>jakarta.enterprise</groupId>
       <artifactId>jakarta.enterprise.cdi-api</artifactId>
-      <version>4.0.1</version>
+      <version>4.1.0</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>jakarta.enterprise</groupId>
+      <artifactId>jakarta.enterprise.cdi-el-api</artifactId>
+      <version>4.1.0</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -975,7 +1059,7 @@
     <dependency>
       <groupId>jakarta.enterprise</groupId>
       <artifactId>jakarta.enterprise.lang-model</artifactId>
-      <version>4.0.1</version>
+      <version>4.1.0</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -987,7 +1071,7 @@
     <dependency>
       <groupId>jakarta.enterprise.concurrent</groupId>
       <artifactId>jakarta.enterprise.concurrent-api</artifactId>
-      <version>3.0.3</version>
+      <version>3.1.1</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -1016,7 +1100,7 @@
     <dependency>
       <groupId>jakarta.interceptor</groupId>
       <artifactId>jakarta.interceptor-api</artifactId>
-      <version>2.1.0</version>
+      <version>2.2.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -1106,7 +1190,7 @@
     <dependency>
       <groupId>jakarta.persistence</groupId>
       <artifactId>jakarta.persistence-api</artifactId>
-      <version>3.1.0</version>
+      <version>3.2.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -1157,7 +1241,7 @@
     <dependency>
       <groupId>jakarta.servlet</groupId>
       <artifactId>jakarta.servlet-api</artifactId>
-      <version>6.0.0</version>
+      <version>6.1.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -1174,7 +1258,7 @@
     <dependency>
       <groupId>jakarta.servlet.jsp</groupId>
       <artifactId>jakarta.servlet.jsp-api</artifactId>
-      <version>3.1.1</version>
+      <version>4.0.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -1225,7 +1309,7 @@
     <dependency>
       <groupId>jakarta.validation</groupId>
       <artifactId>jakarta.validation-api</artifactId>
-      <version>3.0.2</version>
+      <version>3.1.1</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -1237,7 +1321,7 @@
     <dependency>
       <groupId>jakarta.websocket</groupId>
       <artifactId>jakarta.websocket-api</artifactId>
-      <version>2.1.1</version>
+      <version>2.2.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -1254,7 +1338,7 @@
     <dependency>
       <groupId>jakarta.websocket</groupId>
       <artifactId>jakarta.websocket-client-api</artifactId>
-      <version>2.1.1</version>
+      <version>2.2.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -1271,7 +1355,7 @@
     <dependency>
       <groupId>jakarta.ws.rs</groupId>
       <artifactId>jakarta.ws.rs-api</artifactId>
-      <version>3.1.0</version>
+      <version>4.0.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -1288,7 +1372,7 @@
     <dependency>
       <groupId>jakarta.xml.bind</groupId>
       <artifactId>jakarta.xml.bind-api</artifactId>
-      <version>4.0.2</version>
+      <version>4.0.5</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -1324,7 +1408,7 @@
     <dependency>
       <groupId>net.bytebuddy</groupId>
       <artifactId>byte-buddy</artifactId>
-      <version>1.15.11</version>
+      <version>1.18.8</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -1363,7 +1447,7 @@
     <dependency>
       <groupId>org.aesh</groupId>
       <artifactId>aesh</artifactId>
-      <version>2.4</version>
+      <version>2.8.4</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -1387,7 +1471,7 @@
     <dependency>
       <groupId>org.aesh</groupId>
       <artifactId>readline</artifactId>
-      <version>2.2</version>
+      <version>2.6</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -1431,7 +1515,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-amqp-protocol</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1443,7 +1527,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-cli</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1455,7 +1539,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-commons</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1467,7 +1551,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-core-client</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1479,7 +1563,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-dto</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1491,7 +1575,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-hornetq-protocol</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1503,7 +1587,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-hqclient-protocol</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1515,7 +1599,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-jakarta-client</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1527,7 +1611,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-jakarta-ra</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1539,7 +1623,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-jakarta-server</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1551,7 +1635,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-jakarta-service-extensions</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1563,7 +1647,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-jdbc-store</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1575,7 +1659,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-journal</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1587,7 +1671,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-selector</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1599,7 +1683,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-server</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1611,7 +1695,7 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.apache.activemq</groupId>
+      <groupId>org.apache.artemis</groupId>
       <artifactId>artemis-stomp-protocol</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -1625,7 +1709,7 @@
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-lang3</artifactId>
-      <version>3.17.0</version>
+      <version>3.20.0</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2141,7 +2225,7 @@
     <dependency>
       <groupId>org.apache.james</groupId>
       <artifactId>apache-mime4j-core</artifactId>
-      <version>0.8.12</version>
+      <version>0.8.14</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2153,7 +2237,7 @@
     <dependency>
       <groupId>org.apache.james</groupId>
       <artifactId>apache-mime4j-dom</artifactId>
-      <version>0.8.12</version>
+      <version>0.8.14</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2165,7 +2249,7 @@
     <dependency>
       <groupId>org.apache.james</groupId>
       <artifactId>apache-mime4j-storage</artifactId>
-      <version>0.8.12</version>
+      <version>0.8.14</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2213,6 +2297,18 @@
     <dependency>
       <groupId>org.apache.lucene</groupId>
       <artifactId>lucene-facet</artifactId>
+      <version>Not Installed</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.apache.lucene</groupId>
+      <artifactId>lucene-highlighter</artifactId>
       <version>Not Installed</version>
       <licenses>
         <license>
@@ -2297,7 +2393,7 @@
     <dependency>
       <groupId>org.apache.sshd</groupId>
       <artifactId>sshd-common</artifactId>
-      <version>2.15.0</version>
+      <version>2.17.1</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2309,7 +2405,7 @@
     <dependency>
       <groupId>org.apache.sshd</groupId>
       <artifactId>sshd-core</artifactId>
-      <version>2.15.0</version>
+      <version>2.17.1</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2429,7 +2525,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcjmail-jdk18on</artifactId>
-      <version>1.80</version>
+      <version>1.84</version>
       <licenses>
         <license>
           <name>MIT License</name>
@@ -2441,7 +2537,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcpg-jdk18on</artifactId>
-      <version>1.80</version>
+      <version>1.84</version>
       <licenses>
         <license>
           <name>MIT License</name>
@@ -2458,7 +2554,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcpkix-jdk18on</artifactId>
-      <version>1.80</version>
+      <version>1.84</version>
       <licenses>
         <license>
           <name>MIT License</name>
@@ -2470,7 +2566,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcprov-jdk18on</artifactId>
-      <version>1.80</version>
+      <version>1.84</version>
       <licenses>
         <license>
           <name>MIT License</name>
@@ -2482,7 +2578,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcutil-jdk18on</artifactId>
-      <version>1.80</version>
+      <version>1.84</version>
       <licenses>
         <license>
           <name>MIT License</name>
@@ -2539,7 +2635,7 @@
     <dependency>
       <groupId>org.eclipse.angus</groupId>
       <artifactId>angus-activation</artifactId>
-      <version>2.0.2</version>
+      <version>2.0.3</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -2551,7 +2647,7 @@
     <dependency>
       <groupId>org.eclipse.angus</groupId>
       <artifactId>angus-mail</artifactId>
-      <version>2.0.3</version>
+      <version>2.0.4</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -2585,7 +2681,7 @@
     <dependency>
       <groupId>org.eclipse.jgit</groupId>
       <artifactId>org.eclipse.jgit</artifactId>
-      <version>6.10.0.202406032230-r</version>
+      <version>7.6.0.202603022253-r</version>
       <licenses>
         <license>
           <name>BSD 3-Clause "New" or "Revised" License</name>
@@ -2596,7 +2692,7 @@
     <dependency>
       <groupId>org.eclipse.jgit</groupId>
       <artifactId>org.eclipse.jgit.ssh.apache</artifactId>
-      <version>6.10.0.202406032230-r</version>
+      <version>7.6.0.202603022253-r</version>
       <licenses>
         <license>
           <name>BSD 3-Clause "New" or "Revised" License</name>
@@ -2648,7 +2744,7 @@
     <dependency>
       <groupId>org.fusesource.jansi</groupId>
       <artifactId>jansi</artifactId>
-      <version>1.18</version>
+      <version>2.4.3</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2658,23 +2754,6 @@
         <license>
           <name>Eclipse Public License 1.0</name>
           <url>https://repository.jboss.org/licenses/epl-1.0.txt</url>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.glassfish</groupId>
-      <artifactId>jakarta.enterprise.concurrent</artifactId>
-      <version>3.0.1</version>
-      <licenses>
-        <license>
-          <name>Eclipse Public License 2.0</name>
-          <url>https://www.eclipse.org/legal/epl-v20.html</url>
-          <distribution>repo</distribution>
-        </license>
-        <license>
-          <name>GNU General Public License v2.0 only, with Classpath exception</name>
-          <url>https://fedoraproject.org/wiki/Licensing/GPL_Classpath_Exception</url>
-          <distribution>repo</distribution>
         </license>
       </licenses>
     </dependency>
@@ -2713,9 +2792,26 @@
       </licenses>
     </dependency>
     <dependency>
+      <groupId>org.glassfish.concurro</groupId>
+      <artifactId>concurro</artifactId>
+      <version>3.1.0</version>
+      <licenses>
+        <license>
+          <name>Eclipse Public License 2.0</name>
+          <url>https://www.eclipse.org/legal/epl-v20.html</url>
+          <distribution>repo</distribution>
+        </license>
+        <license>
+          <name>GNU General Public License v2.0 only, with Classpath exception</name>
+          <url>https://fedoraproject.org/wiki/Licensing/GPL_Classpath_Exception</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
       <groupId>org.glassfish.expressly</groupId>
       <artifactId>expressly</artifactId>
-      <version>5.0.0</version>
+      <version>6.0.0</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -2732,7 +2828,7 @@
     <dependency>
       <groupId>org.glassfish.jaxb</groupId>
       <artifactId>codemodel</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -2744,7 +2840,7 @@
     <dependency>
       <groupId>org.glassfish.jaxb</groupId>
       <artifactId>jaxb-core</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -2756,7 +2852,7 @@
     <dependency>
       <groupId>org.glassfish.jaxb</groupId>
       <artifactId>jaxb-jxc</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -2768,7 +2864,7 @@
     <dependency>
       <groupId>org.glassfish.jaxb</groupId>
       <artifactId>jaxb-runtime</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -2780,7 +2876,7 @@
     <dependency>
       <groupId>org.glassfish.jaxb</groupId>
       <artifactId>jaxb-xjc</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -2792,7 +2888,7 @@
     <dependency>
       <groupId>org.glassfish.jaxb</groupId>
       <artifactId>txw2</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -2804,7 +2900,7 @@
     <dependency>
       <groupId>org.glassfish.jaxb</groupId>
       <artifactId>xsom</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.8</version>
       <licenses>
         <license>
           <name>Eclipse Distribution License, Version 1.0</name>
@@ -2815,7 +2911,7 @@
     </dependency>
     <dependency>
       <groupId>org.glassfish.soteria</groupId>
-      <artifactId>jakarta.security.enterprise</artifactId>
+      <artifactId>soteria</artifactId>
       <version>Not Installed</version>
       <licenses>
         <license>
@@ -2867,7 +2963,31 @@
     <dependency>
       <groupId>org.hibernate.common</groupId>
       <artifactId>hibernate-commons-annotations</artifactId>
-      <version>7.0.3.Final</version>
+      <version>Not Installed</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.hibernate.models</groupId>
+      <artifactId>hibernate-models</artifactId>
+      <version>1.1.1</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.hibernate.models</groupId>
+      <artifactId>hibernate-models-jandex</artifactId>
+      <version>1.1.1</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2879,11 +2999,11 @@
     <dependency>
       <groupId>org.hibernate.orm</groupId>
       <artifactId>hibernate-core</artifactId>
-      <version>6.6.7.Final</version>
+      <version>7.3.2.Final</version>
       <licenses>
         <license>
-          <name>GNU Lesser General Public License v2.1 or later</name>
-          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
           <distribution>repo</distribution>
         </license>
       </licenses>
@@ -2891,11 +3011,23 @@
     <dependency>
       <groupId>org.hibernate.orm</groupId>
       <artifactId>hibernate-envers</artifactId>
-      <version>6.6.7.Final</version>
+      <version>7.3.2.Final</version>
       <licenses>
         <license>
-          <name>GNU Lesser General Public License v2.1 or later</name>
-          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.hibernate.orm</groupId>
+      <artifactId>hibernate-scan-jandex</artifactId>
+      <version>7.3.2.Final</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
           <distribution>repo</distribution>
         </license>
       </licenses>
@@ -2903,6 +3035,18 @@
     <dependency>
       <groupId>org.hibernate.search</groupId>
       <artifactId>hibernate-search-backend-elasticsearch</artifactId>
+      <version>Not Installed</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.hibernate.search</groupId>
+      <artifactId>hibernate-search-backend-elasticsearch-client-rest4</artifactId>
       <version>Not Installed</version>
       <licenses>
         <license>
@@ -2927,7 +3071,7 @@
     <dependency>
       <groupId>org.hibernate.search</groupId>
       <artifactId>hibernate-search-engine</artifactId>
-      <version>7.2.3.Final</version>
+      <version>8.3.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2939,7 +3083,7 @@
     <dependency>
       <groupId>org.hibernate.search</groupId>
       <artifactId>hibernate-search-mapper-orm</artifactId>
-      <version>7.2.3.Final</version>
+      <version>8.3.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2951,7 +3095,7 @@
     <dependency>
       <groupId>org.hibernate.search</groupId>
       <artifactId>hibernate-search-mapper-pojo-base</artifactId>
-      <version>7.2.3.Final</version>
+      <version>8.3.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2963,7 +3107,7 @@
     <dependency>
       <groupId>org.hibernate.search</groupId>
       <artifactId>hibernate-search-util-common</artifactId>
-      <version>7.2.3.Final</version>
+      <version>8.3.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2975,7 +3119,7 @@
     <dependency>
       <groupId>org.hibernate.validator</groupId>
       <artifactId>hibernate-validator</artifactId>
-      <version>8.0.2.Final</version>
+      <version>9.1.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2987,7 +3131,7 @@
     <dependency>
       <groupId>org.hibernate.validator</groupId>
       <artifactId>hibernate-validator-cdi</artifactId>
-      <version>8.0.2.Final</version>
+      <version>9.1.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3035,7 +3179,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-api</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3047,7 +3191,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-cachestore-jdbc</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3059,7 +3203,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-cachestore-jdbc-common</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3071,7 +3215,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-cachestore-remote</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3119,7 +3263,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-client-hotrod</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3131,7 +3275,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-clustered-counter</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3143,7 +3287,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-clustered-lock</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3155,7 +3299,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-commons</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3167,7 +3311,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-core</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3179,7 +3323,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-counter-api</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3191,7 +3335,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-hibernate-cache-commons</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3203,7 +3347,7 @@
     <dependency>
       <groupId>org.infinispan</groupId>
       <artifactId>infinispan-hibernate-cache-spi</artifactId>
-      <version>15.1.7.Final</version>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3214,20 +3358,8 @@
     </dependency>
     <dependency>
       <groupId>org.infinispan</groupId>
-      <artifactId>infinispan-hibernate-cache-v62</artifactId>
-      <version>15.1.7.Final</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.infinispan</groupId>
-      <artifactId>infinispan-objectfilter</artifactId>
-      <version>15.1.7.Final</version>
+      <artifactId>infinispan-hibernate-cache-v66</artifactId>
+      <version>16.0.11</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3249,45 +3381,9 @@
       </licenses>
     </dependency>
     <dependency>
-      <groupId>org.infinispan</groupId>
-      <artifactId>infinispan-query-core</artifactId>
-      <version>Not Installed</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.infinispan</groupId>
-      <artifactId>infinispan-query-dsl</artifactId>
-      <version>15.1.7.Final</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.infinispan</groupId>
-      <artifactId>infinispan-remote-query-client</artifactId>
-      <version>15.1.7.Final</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
       <groupId>org.infinispan.protostream</groupId>
       <artifactId>protostream</artifactId>
-      <version>5.0.13.Final</version>
+      <version>6.0.7</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3299,7 +3395,7 @@
     <dependency>
       <groupId>org.infinispan.protostream</groupId>
       <artifactId>protostream-types</artifactId>
-      <version>5.0.13.Final</version>
+      <version>6.0.7</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3452,6 +3548,18 @@
       </licenses>
     </dependency>
     <dependency>
+      <groupId>org.jboss.galleon</groupId>
+      <artifactId>galleon-core</artifactId>
+      <version>Not Installed</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
       <groupId>org.jboss.genericjms</groupId>
       <artifactId>generic-jms-ra-jar</artifactId>
       <version>Not Installed</version>
@@ -3489,7 +3597,7 @@
     <dependency>
       <groupId>org.jboss.ironjacamar</groupId>
       <artifactId>ironjacamar-common-api</artifactId>
-      <version>3.0.13.Final</version>
+      <version>3.0.19.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 or later</name>
@@ -3501,7 +3609,7 @@
     <dependency>
       <groupId>org.jboss.ironjacamar</groupId>
       <artifactId>ironjacamar-common-impl</artifactId>
-      <version>3.0.13.Final</version>
+      <version>3.0.19.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 or later</name>
@@ -3513,7 +3621,7 @@
     <dependency>
       <groupId>org.jboss.ironjacamar</groupId>
       <artifactId>ironjacamar-common-spi</artifactId>
-      <version>3.0.13.Final</version>
+      <version>3.0.19.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 or later</name>
@@ -3525,7 +3633,7 @@
     <dependency>
       <groupId>org.jboss.ironjacamar</groupId>
       <artifactId>ironjacamar-core-api</artifactId>
-      <version>3.0.13.Final</version>
+      <version>3.0.19.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 or later</name>
@@ -3537,7 +3645,7 @@
     <dependency>
       <groupId>org.jboss.ironjacamar</groupId>
       <artifactId>ironjacamar-core-impl</artifactId>
-      <version>3.0.13.Final</version>
+      <version>3.0.19.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 or later</name>
@@ -3549,7 +3657,7 @@
     <dependency>
       <groupId>org.jboss.ironjacamar</groupId>
       <artifactId>ironjacamar-deployers-common</artifactId>
-      <version>3.0.13.Final</version>
+      <version>3.0.19.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 or later</name>
@@ -3561,7 +3669,7 @@
     <dependency>
       <groupId>org.jboss.ironjacamar</groupId>
       <artifactId>ironjacamar-jdbc</artifactId>
-      <version>3.0.13.Final</version>
+      <version>3.0.19.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 or later</name>
@@ -3573,7 +3681,7 @@
     <dependency>
       <groupId>org.jboss.ironjacamar</groupId>
       <artifactId>ironjacamar-validator</artifactId>
-      <version>3.0.13.Final</version>
+      <version>3.0.19.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 or later</name>
@@ -3585,7 +3693,7 @@
     <dependency>
       <groupId>org.jboss.logging</groupId>
       <artifactId>commons-logging-jboss-logging</artifactId>
-      <version>1.0.0.Final</version>
+      <version>2.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3597,7 +3705,7 @@
     <dependency>
       <groupId>org.jboss.logging</groupId>
       <artifactId>jboss-logging</artifactId>
-      <version>3.6.1.Final</version>
+      <version>3.6.3.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3645,7 +3753,7 @@
     <dependency>
       <groupId>org.jboss.marshalling</groupId>
       <artifactId>jboss-marshalling</artifactId>
-      <version>2.2.3.Final</version>
+      <version>2.3.0</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3657,7 +3765,7 @@
     <dependency>
       <groupId>org.jboss.marshalling</groupId>
       <artifactId>jboss-marshalling-river</artifactId>
-      <version>2.2.3.Final</version>
+      <version>2.3.0</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3672,8 +3780,8 @@
       <version>Not Installed</version>
       <licenses>
         <license>
-          <name>GNU Lesser General Public License v2.1 or later</name>
-          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
           <distribution>repo</distribution>
         </license>
       </licenses>
@@ -3681,11 +3789,11 @@
     <dependency>
       <groupId>org.jboss.metadata</groupId>
       <artifactId>jboss-metadata-common</artifactId>
-      <version>16.0.0.Final</version>
+      <version>17.1.0</version>
       <licenses>
         <license>
-          <name>GNU Lesser General Public License v2.1 or later</name>
-          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
           <distribution>repo</distribution>
         </license>
       </licenses>
@@ -3693,11 +3801,11 @@
     <dependency>
       <groupId>org.jboss.metadata</groupId>
       <artifactId>jboss-metadata-ear</artifactId>
-      <version>16.0.0.Final</version>
+      <version>17.1.0</version>
       <licenses>
         <license>
-          <name>GNU Lesser General Public License v2.1 or later</name>
-          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
           <distribution>repo</distribution>
         </license>
       </licenses>
@@ -3705,11 +3813,11 @@
     <dependency>
       <groupId>org.jboss.metadata</groupId>
       <artifactId>jboss-metadata-ejb</artifactId>
-      <version>16.0.0.Final</version>
+      <version>17.1.0</version>
       <licenses>
         <license>
-          <name>GNU Lesser General Public License v2.1 or later</name>
-          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
           <distribution>repo</distribution>
         </license>
       </licenses>
@@ -3717,11 +3825,11 @@
     <dependency>
       <groupId>org.jboss.metadata</groupId>
       <artifactId>jboss-metadata-web</artifactId>
-      <version>16.0.0.Final</version>
+      <version>17.1.0</version>
       <licenses>
         <license>
-          <name>GNU Lesser General Public License v2.1 or later</name>
-          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
           <distribution>repo</distribution>
         </license>
       </licenses>
@@ -3782,7 +3890,7 @@
     <dependency>
       <groupId>org.jboss.msc</groupId>
       <artifactId>jboss-msc</artifactId>
-      <version>1.5.5.Final</version>
+      <version>1.5.6.Final</version>
       <licenses>
         <license>
           <name>GNU Lesser General Public License v2.1 only</name>
@@ -3805,7 +3913,7 @@
     <dependency>
       <groupId>org.jboss.narayana.jts</groupId>
       <artifactId>narayana-jts-idlj</artifactId>
-      <version>7.2.1.Final</version>
+      <version>7.3.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3817,7 +3925,7 @@
     <dependency>
       <groupId>org.jboss.narayana.jts</groupId>
       <artifactId>narayana-jts-integration</artifactId>
-      <version>7.2.1.Final</version>
+      <version>7.3.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3889,7 +3997,7 @@
     <dependency>
       <groupId>org.jboss.openjdk-orb</groupId>
       <artifactId>openjdk-orb</artifactId>
-      <version>10.1.1.Final</version>
+      <version>10.1.3.Final</version>
       <licenses>
         <license>
           <name>GNU General Public License v2.0 only, with Classpath exception</name>
@@ -3925,7 +4033,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-atom-provider</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3937,7 +4045,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-cdi</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3949,7 +4057,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-client</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3961,7 +4069,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-client-api</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3973,7 +4081,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-core</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3985,7 +4093,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-core-spi</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -3997,7 +4105,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-crypto</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4009,7 +4117,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-jackson2-provider</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4021,7 +4129,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-jaxb-provider</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4033,7 +4141,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-jsapi</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4045,7 +4153,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-json-binding-provider</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4057,7 +4165,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-json-p-provider</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4069,7 +4177,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-multipart-provider</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4110,7 +4218,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-validator-provider</artifactId>
-      <version>6.2.12.Final</version>
+      <version>7.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4134,7 +4242,7 @@
     <dependency>
       <groupId>org.jboss.slf4j</groupId>
       <artifactId>slf4j-jboss-logmanager</artifactId>
-      <version>2.0.1.Final</version>
+      <version>2.0.2.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4145,8 +4253,8 @@
     </dependency>
     <dependency>
       <groupId>org.jboss.spec.jakarta.el</groupId>
-      <artifactId>jboss-el-api_5.0_spec</artifactId>
-      <version>4.0.1.Final</version>
+      <artifactId>jakarta.el-api</artifactId>
+      <version>6.0.2.Final</version>
       <licenses>
         <license>
           <name>Eclipse Public License 2.0</name>
@@ -4161,11 +4269,6 @@
         <license>
           <name>Apache License 2.0</name>
           <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-        <license>
-          <name>GNU Lesser General Public License v2.1 or later</name>
-          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
           <distribution>repo</distribution>
         </license>
       </licenses>
@@ -4208,7 +4311,7 @@
     <dependency>
       <groupId>org.jboss.threads</groupId>
       <artifactId>jboss-threads</artifactId>
-      <version>2.4.0.Final</version>
+      <version>3.9.2</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4244,7 +4347,7 @@
     <dependency>
       <groupId>org.jboss.weld</groupId>
       <artifactId>weld-api</artifactId>
-      <version>5.0.SP3</version>
+      <version>6.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4256,7 +4359,7 @@
     <dependency>
       <groupId>org.jboss.weld</groupId>
       <artifactId>weld-core-impl</artifactId>
-      <version>5.1.5.Final</version>
+      <version>6.0.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4268,7 +4371,7 @@
     <dependency>
       <groupId>org.jboss.weld</groupId>
       <artifactId>weld-lite-extension-translator</artifactId>
-      <version>5.1.5.Final</version>
+      <version>6.0.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4280,7 +4383,7 @@
     <dependency>
       <groupId>org.jboss.weld</groupId>
       <artifactId>weld-spi</artifactId>
-      <version>5.0.SP3</version>
+      <version>6.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4292,7 +4395,7 @@
     <dependency>
       <groupId>org.jboss.weld.module</groupId>
       <artifactId>weld-ejb</artifactId>
-      <version>5.1.5.Final</version>
+      <version>6.0.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4316,7 +4419,7 @@
     <dependency>
       <groupId>org.jboss.weld.module</groupId>
       <artifactId>weld-jta</artifactId>
-      <version>5.1.5.Final</version>
+      <version>6.0.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4328,7 +4431,7 @@
     <dependency>
       <groupId>org.jboss.weld.module</groupId>
       <artifactId>weld-web</artifactId>
-      <version>5.1.5.Final</version>
+      <version>6.0.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4505,7 +4608,7 @@
     <dependency>
       <groupId>org.jctools</groupId>
       <artifactId>jctools-core</artifactId>
-      <version>4.0.5</version>
+      <version>4.0.6</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4517,7 +4620,7 @@
     <dependency>
       <groupId>org.jgroups</groupId>
       <artifactId>jgroups</artifactId>
-      <version>5.3.18.Final</version>
+      <version>5.5.5.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4553,7 +4656,7 @@
     <dependency>
       <groupId>org.jgroups.kubernetes</groupId>
       <artifactId>jgroups-kubernetes</artifactId>
-      <version>2.0.2.Final</version>
+      <version>3.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4803,7 +4906,7 @@
     <dependency>
       <groupId>org.slf4j</groupId>
       <artifactId>slf4j-api</artifactId>
-      <version>2.0.16</version>
+      <version>2.0.17</version>
       <licenses>
         <license>
           <name>MIT License</name>
@@ -4826,8 +4929,8 @@
     </dependency>
     <dependency>
       <groupId>org.wildfly</groupId>
-      <artifactId>jipijapa-hibernate6</artifactId>
-      <version>36.0.1.Final</version>
+      <artifactId>jipijapa-hibernate7</artifactId>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4839,7 +4942,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>jipijapa-hibernatesearch</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4851,7 +4954,19 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>jipijapa-spi</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly</groupId>
+      <artifactId>persistence-cdi-extension</artifactId>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4887,7 +5002,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-bean-validation</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -4923,7 +5038,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-common</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5031,7 +5146,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-infinispan-client-api</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5043,7 +5158,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-infinispan-client-service</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5055,7 +5170,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-infinispan-embedded-service</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5067,7 +5182,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-infinispan-extension</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5079,7 +5194,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-jgroups-api</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5103,7 +5218,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-jgroups-spi</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5115,7 +5230,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-marshalling-api</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5127,7 +5242,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-marshalling-jboss</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5139,7 +5254,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-marshalling-protostream</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5151,7 +5266,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-server-api</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5163,7 +5278,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-server-extension</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5175,7 +5290,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-server-service</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5187,7 +5302,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-service</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5199,7 +5314,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-singleton-api</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5211,7 +5326,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-singleton-compat</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5223,7 +5338,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-singleton-extension</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5235,7 +5350,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-singleton-server</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5259,7 +5374,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-clustering-web-container</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5342,8 +5457,8 @@
     </dependency>
     <dependency>
       <groupId>org.wildfly</groupId>
-      <artifactId>wildfly-concurrency-impl-30</artifactId>
-      <version>36.0.1.Final</version>
+      <artifactId>wildfly-concurrency-impl-31</artifactId>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5355,7 +5470,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-concurrency-spi</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5367,7 +5482,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-connector</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5391,7 +5506,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-ee</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5403,7 +5518,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-ee-feature-pack-product-conf</artifactId>
-      <version>Not Installed</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5463,7 +5578,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-iiop-openjdk</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5487,7 +5602,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-jaxrs</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5511,7 +5626,19 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-jpa</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly</groupId>
+      <artifactId>wildfly-jpa-container-32</artifactId>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5643,7 +5770,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-naming</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5739,7 +5866,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-transactions</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5751,7 +5878,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-undertow</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5763,7 +5890,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-web-common</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5799,7 +5926,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-weld</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5811,7 +5938,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-weld-bean-validation</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5823,7 +5950,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-weld-common</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5847,7 +5974,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-weld-jpa</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5859,7 +5986,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-weld-spi</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5871,7 +5998,7 @@
     <dependency>
       <groupId>org.wildfly</groupId>
       <artifactId>wildfly-weld-transactions</artifactId>
-      <version>36.0.1.Final</version>
+      <version>40.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5918,8 +6045,20 @@
     </dependency>
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
+      <artifactId>wildfly-clustering-cache-caffeine</artifactId>
+      <version>10.0.7.Final</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-cache-infinispan-common</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5931,7 +6070,31 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-cache-infinispan-embedded</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly.clustering</groupId>
+      <artifactId>wildfly-clustering-cache-infinispan-persistence-jdbc</artifactId>
+      <version>10.0.7.Final</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly.clustering</groupId>
+      <artifactId>wildfly-clustering-cache-infinispan-persistence-remote</artifactId>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5943,7 +6106,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-cache-infinispan-remote</artifactId>
-      <version>Not Installed</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5955,7 +6118,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-cache-spi</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5967,7 +6130,19 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-context</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly.clustering</groupId>
+      <artifactId>wildfly-clustering-function</artifactId>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5979,7 +6154,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-marshalling-jboss</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -5991,7 +6166,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-marshalling-protostream</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6003,7 +6178,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-marshalling-spi</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6015,7 +6190,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-server-api</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6027,7 +6202,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-server-infinispan</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6039,7 +6214,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-server-jgroups</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6051,7 +6226,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-server-local</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6063,7 +6238,7 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-server-spi</artifactId>
-      <version>6.0.4.Final</version>
+      <version>10.0.7.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6075,6 +6250,42 @@
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-session-cache</artifactId>
+      <version>Not Installed</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly.clustering</groupId>
+      <artifactId>wildfly-clustering-session-container-servlet-6.0</artifactId>
+      <version>Not Installed</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly.clustering</groupId>
+      <artifactId>wildfly-clustering-session-container-servlet-6.1</artifactId>
+      <version>Not Installed</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly.clustering</groupId>
+      <artifactId>wildfly-clustering-session-container-spi</artifactId>
       <version>Not Installed</version>
       <licenses>
         <license>
@@ -6110,30 +6321,6 @@
     </dependency>
     <dependency>
       <groupId>org.wildfly.clustering</groupId>
-      <artifactId>wildfly-clustering-session-spec-servlet-6.0</artifactId>
-      <version>Not Installed</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.wildfly.clustering</groupId>
-      <artifactId>wildfly-clustering-session-spec-spi</artifactId>
-      <version>Not Installed</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.wildfly.clustering</groupId>
       <artifactId>wildfly-clustering-session-spi</artifactId>
       <version>Not Installed</version>
       <licenses>
@@ -6147,7 +6334,7 @@
     <dependency>
       <groupId>org.wildfly.common</groupId>
       <artifactId>wildfly-common</artifactId>
-      <version>1.7.0.Final</version>
+      <version>2.0.1</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6159,7 +6346,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-cli</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6175,7 +6362,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-controller</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6187,7 +6374,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-controller-client</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6199,7 +6386,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-core-management-client</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6211,7 +6398,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-core-management-subsystem</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6223,7 +6410,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-core-security</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6235,7 +6422,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-deployment-repository</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6247,7 +6434,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-deployment-scanner</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6271,7 +6458,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-domain-http-error-context</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6283,7 +6470,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-domain-http-interface</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6295,7 +6482,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-domain-management</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6307,7 +6494,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-elytron-integration</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6319,7 +6506,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-elytron-tool-wrapper</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6331,7 +6518,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-embedded</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6343,7 +6530,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-event-logger</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6355,7 +6542,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-host-controller</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6367,7 +6554,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-installation-manager</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6379,7 +6566,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-io</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6391,7 +6578,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-io-spi</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6403,7 +6590,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-jar-runtime</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6415,7 +6602,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-jmx</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6427,7 +6614,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-logging</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6439,7 +6626,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-management-client-content</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6451,7 +6638,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-network</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6463,7 +6650,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-patching</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6475,7 +6662,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-platform-mbean</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6487,7 +6674,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-process-controller</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6499,7 +6686,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-protocol</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6511,7 +6698,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-remoting</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6523,7 +6710,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-request-controller</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6535,7 +6722,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-security-manager</artifactId>
-      <version>28.0.1.Final</version>
+      <version>Not Installed</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6547,7 +6734,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-server</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6559,7 +6746,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-service</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6571,7 +6758,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-subsystem</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6583,7 +6770,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-threads</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6595,7 +6782,7 @@
     <dependency>
       <groupId>org.wildfly.core</groupId>
       <artifactId>wildfly-version</artifactId>
-      <version>28.0.1.Final</version>
+      <version>32.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6619,7 +6806,7 @@
     <dependency>
       <groupId>org.wildfly.installation-manager</groupId>
       <artifactId>installation-manager-api</artifactId>
-      <version>1.1.1.Final</version>
+      <version>1.2.1.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6631,7 +6818,19 @@
     <dependency>
       <groupId>org.wildfly.launcher</groupId>
       <artifactId>wildfly-launcher</artifactId>
-      <version>1.0.2.Final</version>
+      <version>1.0.3.Final</version>
+      <licenses>
+        <license>
+          <name>Apache License 2.0</name>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+          <distribution>repo</distribution>
+        </license>
+      </licenses>
+    </dependency>
+    <dependency>
+      <groupId>org.wildfly.openssl</groupId>
+      <artifactId>wildfly-openssl-all</artifactId>
+      <version>2.3.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6643,55 +6842,7 @@
     <dependency>
       <groupId>org.wildfly.openssl</groupId>
       <artifactId>wildfly-openssl-java</artifactId>
-      <version>2.2.5.Final</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.wildfly.openssl</groupId>
-      <artifactId>wildfly-openssl-linux-s390x</artifactId>
-      <version>2.2.2.SP01</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.wildfly.openssl</groupId>
-      <artifactId>wildfly-openssl-linux-x86_64</artifactId>
-      <version>2.2.2.SP01</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.wildfly.openssl</groupId>
-      <artifactId>wildfly-openssl-macosx-x86_64</artifactId>
-      <version>2.2.2.Final</version>
-      <licenses>
-        <license>
-          <name>Apache License 2.0</name>
-          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-          <distribution>repo</distribution>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.wildfly.openssl</groupId>
-      <artifactId>wildfly-openssl-windows-x86_64</artifactId>
-      <version>2.2.2.Final</version>
+      <version>2.3.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6703,7 +6854,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-asn1</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6715,7 +6866,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-audit</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6727,7 +6878,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-auth</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6739,7 +6890,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-auth-server</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6751,7 +6902,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-auth-server-deprecated</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6763,7 +6914,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-auth-server-http</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6775,7 +6926,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-auth-server-sasl</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6787,7 +6938,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-auth-util</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6799,7 +6950,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-base</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6811,7 +6962,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-client</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6823,7 +6974,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-credential</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6835,7 +6986,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-credential-source-impl</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6847,7 +6998,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-credential-store</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6859,7 +7010,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-digest</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6871,7 +7022,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-dynamic-ssl</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6883,7 +7034,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-encryption</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6895,7 +7046,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6907,7 +7058,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-basic</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6919,7 +7070,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-bearer</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6931,7 +7082,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-cert</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6943,7 +7094,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-digest</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6955,7 +7106,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-external</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6967,7 +7118,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-form</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -6991,7 +7142,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-spnego</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7003,7 +7154,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-sso</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7027,7 +7178,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-http-util</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7063,7 +7214,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-json-util</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7075,7 +7226,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-keystore</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7087,7 +7238,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-mechanism</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7099,7 +7250,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-mechanism-digest</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7111,7 +7262,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-mechanism-gssapi</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7123,7 +7274,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-mechanism-http</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7135,7 +7286,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-mechanism-oauth2</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7147,7 +7298,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-mechanism-scram</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7159,7 +7310,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-password-impl</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7171,7 +7322,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-permission</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7183,7 +7334,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-provider-util</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7195,7 +7346,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-realm</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7207,7 +7358,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-realm-jdbc</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7219,7 +7370,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-realm-ldap</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7231,7 +7382,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-realm-token</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7243,7 +7394,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7255,7 +7406,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-anonymous</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7267,7 +7418,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-auth-util</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7279,7 +7430,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-digest</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7291,7 +7442,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-entity</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7303,7 +7454,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-external</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7315,7 +7466,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-gs2</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7327,7 +7478,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-gssapi</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7339,7 +7490,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-localuser</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7351,7 +7502,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-oauth2</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7363,7 +7514,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-otp</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7375,7 +7526,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-plain</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7387,7 +7538,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-sasl-scram</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7399,7 +7550,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-security-manager</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7411,7 +7562,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-security-manager-action</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7423,7 +7574,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-ssh-util</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7435,7 +7586,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-ssl</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7447,7 +7598,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-tool</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7459,7 +7610,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-util</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7471,7 +7622,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-x500</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7483,7 +7634,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-x500-cert</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7495,7 +7646,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-x500-cert-acme</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7507,7 +7658,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-x500-cert-util</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7519,7 +7670,7 @@
     <dependency>
       <groupId>org.wildfly.security</groupId>
       <artifactId>wildfly-elytron-x500-principal</artifactId>
-      <version>2.6.4.Final</version>
+      <version>2.9.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7531,7 +7682,7 @@
     <dependency>
       <groupId>org.wildfly.security.elytron-web</groupId>
       <artifactId>undertow-server</artifactId>
-      <version>4.1.2.Final</version>
+      <version>4.2.1.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7543,7 +7694,7 @@
     <dependency>
       <groupId>org.wildfly.security.elytron-web</groupId>
       <artifactId>undertow-server-servlet</artifactId>
-      <version>4.1.2.Final</version>
+      <version>4.2.1.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7555,7 +7706,7 @@
     <dependency>
       <groupId>org.wildfly.security.jakarta</groupId>
       <artifactId>jakarta-authentication</artifactId>
-      <version>3.1.4.Final</version>
+      <version>4.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7567,7 +7718,7 @@
     <dependency>
       <groupId>org.wildfly.security.jakarta</groupId>
       <artifactId>jakarta-authorization</artifactId>
-      <version>3.1.4.Final</version>
+      <version>4.0.0.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7649,7 +7800,7 @@
     <dependency>
       <groupId>org.wildfly.wildfly-http-client</groupId>
       <artifactId>wildfly-http-client-common</artifactId>
-      <version>2.1.0.Final</version>
+      <version>2.1.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7673,7 +7824,7 @@
     <dependency>
       <groupId>org.wildfly.wildfly-http-client</groupId>
       <artifactId>wildfly-http-naming-client</artifactId>
-      <version>2.1.0.Final</version>
+      <version>2.1.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7685,7 +7836,7 @@
     <dependency>
       <groupId>org.wildfly.wildfly-http-client</groupId>
       <artifactId>wildfly-http-transaction-client</artifactId>
-      <version>2.1.0.Final</version>
+      <version>2.1.4.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -7697,7 +7848,7 @@
     <dependency>
       <groupId>org.yaml</groupId>
       <artifactId>snakeyaml</artifactId>
-      <version>2.4</version>
+      <version>2.6</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>

@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="netty-codec-4.1.119.Final.jar"/>
+        <resource-root path="netty-codec-4.1.133.Final.jar"/>
     </resources>
 
     <dependencies>

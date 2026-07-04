@@ -10,11 +10,11 @@
   </properties>
 
   <resources>
-    <resource-root path="weld-core-impl-5.1.5.Final.jar"/>
-    <resource-root path="weld-lite-extension-translator-5.1.5.Final.jar"/>
-    <resource-root path="weld-ejb-5.1.5.Final.jar"/>
-    <resource-root path="weld-jta-5.1.5.Final.jar"/>
-    <resource-root path="weld-web-5.1.5.Final.jar"/>
+    <resource-root path="weld-core-impl-6.0.4.Final.jar"/>
+    <resource-root path="weld-lite-extension-translator-6.0.4.Final.jar"/>
+    <resource-root path="weld-ejb-6.0.4.Final.jar"/>
+    <resource-root path="weld-jta-6.0.4.Final.jar"/>
+    <resource-root path="weld-web-6.0.4.Final.jar"/>
   </resources>
 
   <dependencies>

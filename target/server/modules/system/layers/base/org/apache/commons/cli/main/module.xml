@@ -10,6 +10,6 @@
     </properties>
 
     <resources>
-        <resource-root path="commons-cli-1.9.0.jar"/>
+        <resource-root path="commons-cli-1.11.0.jar"/>
     </resources>
 </module>

@@ -5,7 +5,7 @@
   -->
 <module name="com.fasterxml.jackson.core.jackson-annotations" xmlns="urn:jboss:module:1.9">
      <resources>
-        <resource-root path="jackson-annotations-2.18.3.jar"/>
+        <resource-root path="jackson-annotations-2.21.jar"/>
     </resources>
 
     <dependencies>

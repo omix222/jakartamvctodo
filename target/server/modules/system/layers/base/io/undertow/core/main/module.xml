@@ -6,7 +6,7 @@
 <module name="io.undertow.core" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="undertow-core-2.3.18.Final.jar"/>
+        <resource-root path="undertow-core-2.4.1.Final.jar"/>
     </resources>
 
     <dependencies>

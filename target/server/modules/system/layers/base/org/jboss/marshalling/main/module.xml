@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="jboss-marshalling-2.2.3.Final.jar"/>
+        <resource-root path="jboss-marshalling-2.3.0.jar"/>
     </resources>
 
     <dependencies>

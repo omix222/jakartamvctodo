@@ -6,6 +6,6 @@
 <module name="jakarta.servlet.api" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="jakarta.servlet-api-6.0.0.jar"/>
+        <resource-root path="jakarta.servlet-api-6.1.0.jar"/>
     </resources>
 </module>

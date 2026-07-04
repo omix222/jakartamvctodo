@@ -10,8 +10,8 @@
 
     <resources>
         <resource-root path="aesh-extensions-1.8.jar"/>
-        <resource-root path="readline-2.2.jar"/>
-        <resource-root path="aesh-2.4.jar"/>
+        <resource-root path="readline-2.6.jar"/>
+        <resource-root path="aesh-2.8.4.jar"/>
     </resources>
 
     <dependencies>

@@ -6,7 +6,7 @@
 <module name="org.hibernate.validator.cdi" xmlns="urn:jboss:module:1.9">
 
   <resources>
-    <resource-root path="hibernate-validator-cdi-8.0.2.Final.jar"/>
+    <resource-root path="hibernate-validator-cdi-9.1.0.Final.jar"/>
   </resources>
 
   <dependencies>

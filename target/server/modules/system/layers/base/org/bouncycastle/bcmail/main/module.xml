@@ -11,7 +11,7 @@
 
     <resources>
         <!-- bcjmail is the Jakarta version of bcmail -->
-        <resource-root path="bcjmail-jdk18on-1.80.jar"/>
+        <resource-root path="bcjmail-jdk18on-1.84.jar"/>
     </resources>
 
     <dependencies>

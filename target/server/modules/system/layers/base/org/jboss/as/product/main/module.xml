@@ -11,6 +11,6 @@
 
     <resources>
         <resource-root path="."/>
-        <resource-root path="wildfly-feature-pack-product-conf-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-feature-pack-product-conf-40.0.0.Final.jar"/>
     </resources>
 </module>

@@ -15,7 +15,7 @@
     </exports>
 
     <resources>
-        <resource-root path="wildfly-embedded-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-embedded-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

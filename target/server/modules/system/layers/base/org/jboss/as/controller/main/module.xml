@@ -10,7 +10,7 @@
 
     <resources>
         <resource-root path="dir"/>
-        <resource-root path="wildfly-controller-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-controller-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

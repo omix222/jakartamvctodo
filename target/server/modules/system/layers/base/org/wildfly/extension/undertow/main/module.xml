@@ -13,7 +13,7 @@
     </exports>
 
     <resources>
-        <resource-root path="wildfly-undertow-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-undertow-40.0.0.Final.jar"/>
     </resources>
 
     <dependencies>
@@ -41,6 +41,8 @@
         <!-- Allow dynamic loading of distributable session management provider -->
         <module name="org.wildfly.clustering.web.undertow" services="import" optional="true"/>
         <module name="org.wildfly.extension.request-controller"/>
+        <!-- Allow dynamic loading of host service installer provider -->
+        <module name="org.wildfly.microprofile.openapi-smallrye.host" services="import" optional="true"/>
         <module name="org.jboss.as.controller"/>
         <module name="org.jboss.as.domain-management"/>
         <module name="org.jboss.as.ee"/>
@@ -72,7 +74,7 @@
         <module name="org.jboss.xnio.nio" services="import"/>
         <module name="org.wildfly.http-client.common"/>
         <module name="org.wildfly.event.logger"/>
-        <module name="org.wildfly.common" optional="true"/>
+        <module name="org.wildfly.common"/>
         <module name="org.wildfly.service"/>
         <module name="org.wildfly.subsystem"/>
     </dependencies>

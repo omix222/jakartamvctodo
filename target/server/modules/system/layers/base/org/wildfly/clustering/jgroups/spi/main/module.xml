@@ -10,11 +10,13 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-clustering-jgroups-spi-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-clustering-jgroups-spi-40.0.0.Final.jar"/>
     </resources>
 
     <dependencies>
         <module name="org.jboss.as.clustering.common"/>
+        <!-- Provides AddressFactory implementation required by Infinispan -->
+        <module name="org.jboss.as.clustering.infinispan" services="import" optional="true"/>
         <module name="org.jboss.modules"/>
         <module name="org.jgroups"/>
         <module name="org.wildfly.clustering.jgroups.api"/>

@@ -5,7 +5,7 @@
   -->
 <module name="org.wildfly.extension.core-management-client" xmlns="urn:jboss:module:1.9">
     <resources>
-        <resource-root path="wildfly-core-management-client-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-core-management-client-32.0.0.Final.jar"/>
     </resources>
     <dependencies>
     </dependencies>

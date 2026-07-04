@@ -10,10 +10,10 @@
     </properties>
 
     <resources>
-        <resource-root path="ironjacamar-common-impl-3.0.13.Final.jar"/>
-        <resource-root path="ironjacamar-core-impl-3.0.13.Final.jar"/>
-        <resource-root path="ironjacamar-deployers-common-3.0.13.Final.jar"/>
-        <resource-root path="ironjacamar-validator-3.0.13.Final.jar"/>
+        <resource-root path="ironjacamar-common-impl-3.0.19.Final.jar"/>
+        <resource-root path="ironjacamar-core-impl-3.0.19.Final.jar"/>
+        <resource-root path="ironjacamar-deployers-common-3.0.19.Final.jar"/>
+        <resource-root path="ironjacamar-validator-3.0.19.Final.jar"/>
     </resources>
 
     <dependencies>

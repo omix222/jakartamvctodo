@@ -6,7 +6,7 @@
 <module name="jakarta.validation.api" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="jakarta.validation-api-3.0.2.jar"/>
+        <resource-root path="jakarta.validation-api-3.1.1.jar"/>
     </resources>
 
     <dependencies>

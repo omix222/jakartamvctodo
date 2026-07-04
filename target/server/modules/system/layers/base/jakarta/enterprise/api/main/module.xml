@@ -6,8 +6,9 @@
 <module name="jakarta.enterprise.api" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="jakarta.enterprise.cdi-api-4.0.1.jar"/>
-        <resource-root path="jakarta.enterprise.lang-model-4.0.1.jar"/>
+        <resource-root path="jakarta.enterprise.cdi-api-4.1.0.jar"/>
+        <resource-root path="jakarta.enterprise.cdi-el-api-4.1.0.jar"/>
+        <resource-root path="jakarta.enterprise.lang-model-4.1.0.jar"/>
     </resources>
 
     <dependencies>

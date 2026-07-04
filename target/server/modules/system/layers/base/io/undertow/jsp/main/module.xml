@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="jastow-2.2.8.Final.jar"/>
+        <resource-root path="jastow-2.3.0.Final.jar"/>
     </resources>
 
     <dependencies>

@@ -13,7 +13,7 @@
     </exports>
 
     <resources>
-        <resource-root path="wildfly-deployment-scanner-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-deployment-scanner-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

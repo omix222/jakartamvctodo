@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="weld-spi-5.0.SP3.jar"/>
+        <resource-root path="weld-spi-6.0.Final.jar"/>
     </resources>
 
     <dependencies>

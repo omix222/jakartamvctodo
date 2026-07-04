@@ -9,7 +9,8 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-jar-runtime-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-jar-runtime-32.0.0.Final.jar"/>
+        <resource-root path="bootable-configurators"/>
     </resources>
 
     <exports>

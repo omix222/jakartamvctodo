@@ -10,11 +10,10 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-clustering-server-service-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-clustering-server-service-40.0.0.Final.jar"/>
     </resources>
 
     <dependencies>
-        <module name="org.jboss.as.clustering.common"/>
         <module name="org.jboss.as.controller"/>
         <module name="org.wildfly.clustering.server.api"/>
         <!-- Enable dynamic installation of clustering services per channel or cache -->

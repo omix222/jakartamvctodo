@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-version-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-version-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

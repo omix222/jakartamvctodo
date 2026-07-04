@@ -11,9 +11,9 @@
 
 
     <resources>
-        <resource-root path="infinispan-hibernate-cache-spi-15.1.7.Final.jar"/>
-        <resource-root path="infinispan-hibernate-cache-commons-15.1.7.Final.jar"/>
-        <resource-root path="infinispan-hibernate-cache-v62-15.1.7.Final.jar"/>
+        <resource-root path="infinispan-hibernate-cache-spi-16.0.11.jar"/>
+        <resource-root path="infinispan-hibernate-cache-commons-16.0.11.jar"/>
+        <resource-root path="infinispan-hibernate-cache-v66-16.0.11.jar"/>
     </resources>
 
     <dependencies>
@@ -25,6 +25,8 @@
         <module name="org.hibernate.jipijapa-hibernate" services="import"/>
         <module name="org.infinispan.commons"/>
         <module name="org.infinispan.core" services="import"/>
+        <module name="org.infinispan.protostream"/>
+        <module name="org.infinispan.protostream.types"/>
         <module name="org.jboss.as.jpa.spi"/>
         <module name="org.jboss.logging"/>
         <module name="org.wildfly.clustering.cache.infinispan.embedded" services="import"/>

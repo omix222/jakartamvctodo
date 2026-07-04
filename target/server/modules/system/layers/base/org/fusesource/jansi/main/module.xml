@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="jansi-1.18.jar"/>
+        <resource-root path="jansi-2.4.3.jar"/>
     </resources>
 
     <dependencies>

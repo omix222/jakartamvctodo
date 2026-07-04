@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="byte-buddy-1.15.11.jar"/>
+        <resource-root path="byte-buddy-1.18.8.jar"/>
     </resources>
 
     <dependencies>

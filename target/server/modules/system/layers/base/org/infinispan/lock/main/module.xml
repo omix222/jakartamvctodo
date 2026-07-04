@@ -6,12 +6,13 @@
 <module name="org.infinispan.lock" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="infinispan-clustered-lock-15.1.7.Final.jar"/>
+        <resource-root path="infinispan-clustered-lock-16.0.11.jar"/>
     </resources>
 
     <dependencies>
         <module name="org.infinispan.commons"/>
         <module name="org.infinispan.core"/>
+        <module name="org.infinispan.protostream"/>
         <module name="org.jboss.logging"/>
     </dependencies>
 

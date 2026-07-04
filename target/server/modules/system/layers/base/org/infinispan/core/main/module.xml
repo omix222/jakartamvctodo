@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="infinispan-core-15.1.7.Final.jar"/>
+        <resource-root path="infinispan-core-16.0.11.jar"/>
     </resources>
 
     <dependencies>

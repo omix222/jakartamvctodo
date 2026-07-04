@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-io-spi-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-io-spi-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

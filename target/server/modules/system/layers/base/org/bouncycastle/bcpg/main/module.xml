@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="bcpg-jdk18on-1.80.jar"/>
+        <resource-root path="bcpg-jdk18on-1.84.jar"/>
     </resources>
 
     <dependencies>

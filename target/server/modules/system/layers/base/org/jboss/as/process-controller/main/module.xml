@@ -6,7 +6,7 @@
 <module name="org.jboss.as.process-controller" xmlns="urn:jboss:module:1.9">
     <properties>
         <property name="jboss.api" value="private"/>
-        <property name="jboss.require-java-version" value="11"/>
+        <property name="jboss.require-java-version" value="17"/>
     </properties>
 
     <exports>
@@ -16,7 +16,7 @@
     <main-class name="org.jboss.as.process.Main"/>
 
     <resources>
-        <resource-root path="wildfly-process-controller-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-process-controller-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

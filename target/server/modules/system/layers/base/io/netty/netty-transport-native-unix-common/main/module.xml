@@ -9,10 +9,10 @@
     </properties>
 
     <resources>
-        <resource-root path="netty-transport-native-unix-common-4.1.119.Final-linux-x86_64.jar"/>
-        <resource-root path="netty-transport-native-unix-common-4.1.119.Final-linux-aarch_64.jar"/>
-        <resource-root path="netty-transport-native-unix-common-4.1.119.Final-osx-x86_64.jar"/>
-        <resource-root path="netty-transport-native-unix-common-4.1.119.Final-osx-aarch_64.jar"/>
+        <resource-root path="netty-transport-native-unix-common-4.1.133.Final-linux-x86_64.jar"/>
+        <resource-root path="netty-transport-native-unix-common-4.1.133.Final-linux-aarch_64.jar"/>
+        <resource-root path="netty-transport-native-unix-common-4.1.133.Final-osx-x86_64.jar"/>
+        <resource-root path="netty-transport-native-unix-common-4.1.133.Final-osx-aarch_64.jar"/>
     </resources>
 
     <dependencies>

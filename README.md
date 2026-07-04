@@ -3,15 +3,15 @@
 Jakarta MVC + Thymeleaf で作った TODO アプリです。WildFly の Bootable JAR（UberJar）形式で、単一の JAR ファイルだけで起動できます。
 
 ![Java](https://img.shields.io/badge/Java-21%2B-orange)
-![Jakarta EE](https://img.shields.io/badge/Jakarta%20EE-10-blue)
-![WildFly](https://img.shields.io/badge/WildFly-36.0.1.Final-green)
+![Jakarta EE](https://img.shields.io/badge/Jakarta%20EE-11-blue)
+![WildFly](https://img.shields.io/badge/WildFly-40.0.0.Final-green)
 
 ## 技術スタック
 
 | 分類 | 技術 |
 |---|---|
-| アプリケーションサーバー | WildFly 36.0.1.Final（Bootable JAR） |
-| Web フレームワーク | Jakarta MVC 2.1（Eclipse Krazo 3.0.1） |
+| アプリケーションサーバー | WildFly 40.0.0.Final（Bootable JAR） |
+| Web フレームワーク | Jakarta MVC 3.0（Eclipse Krazo 4.0.1） |
 | テンプレートエンジン | Thymeleaf（krazo-thymeleaf 拡張） |
 | 永続化 | Jakarta Persistence（Hibernate ORM） |
 | データベース | H2（ファイル永続化、デフォルト: `~/.mvctodo/todo.mv.db`） |

@@ -6,15 +6,13 @@
 <module name="org.infinispan.protostream" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="protostream-5.0.13.Final.jar"/>
+        <resource-root path="protostream-6.0.7.jar"/>
     </resources>
 
     <dependencies>
-        <module name="java.compiler"/>
         <module name="java.logging"/>
 
         <module name="jdk.unsupported"/>
-        <module name="com.squareup.protoparser"/>
         <module name="org.jboss.logging"/>
     </dependencies>
 

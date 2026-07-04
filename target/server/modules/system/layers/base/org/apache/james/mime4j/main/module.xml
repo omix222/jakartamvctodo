@@ -10,9 +10,9 @@
     </properties>
 
     <resources>
-        <resource-root path="apache-mime4j-core-0.8.12.jar"/>
-        <resource-root path="apache-mime4j-dom-0.8.12.jar"/>
-        <resource-root path="apache-mime4j-storage-0.8.12.jar"/>
+        <resource-root path="apache-mime4j-core-0.8.14.jar"/>
+        <resource-root path="apache-mime4j-dom-0.8.14.jar"/>
+        <resource-root path="apache-mime4j-storage-0.8.14.jar"/>
     </resources>
 
     <dependencies>

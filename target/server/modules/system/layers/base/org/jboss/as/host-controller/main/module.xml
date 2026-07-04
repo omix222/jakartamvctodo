@@ -6,13 +6,13 @@
 <module name="org.jboss.as.host-controller" xmlns="urn:jboss:module:1.9">
     <properties>
         <property name="jboss.api" value="private"/>
-        <property name="jboss.require-java-version" value="11"/>
+        <property name="jboss.require-java-version" value="17"/>
     </properties>
 
     <main-class name="org.jboss.as.host.controller.Main"/>
 
     <resources>
-        <resource-root path="wildfly-host-controller-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-host-controller-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

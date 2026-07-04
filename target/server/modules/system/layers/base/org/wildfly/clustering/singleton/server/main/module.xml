@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-clustering-singleton-server-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-clustering-singleton-server-40.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

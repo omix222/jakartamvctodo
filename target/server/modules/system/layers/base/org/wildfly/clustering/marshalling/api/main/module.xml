@@ -6,6 +6,6 @@
 <module name="org.wildfly.clustering.marshalling.api" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="wildfly-clustering-marshalling-api-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-clustering-marshalling-api-40.0.0.Final.jar"/>
     </resources>
 </module>

@@ -6,7 +6,7 @@
 <module name="jakarta.xml.bind.api" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="jakarta.xml.bind-api-4.0.2.jar"/>
+        <resource-root path="jakarta.xml.bind-api-4.0.5.jar"/>
     </resources>
 
     <dependencies>

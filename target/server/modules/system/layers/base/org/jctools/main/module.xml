@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="jctools-core-4.0.5.jar"/>
+        <resource-root path="jctools-core-4.0.6.jar"/>
     </resources>
 
     <dependencies>

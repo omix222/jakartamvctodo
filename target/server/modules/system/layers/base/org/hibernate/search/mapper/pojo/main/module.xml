@@ -7,14 +7,15 @@
 <module name="org.hibernate.search.mapper.pojo" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="hibernate-search-mapper-pojo-base-7.2.3.Final.jar"/>
+        <resource-root path="hibernate-search-mapper-pojo-base-8.3.0.Final.jar"/>
     </resources>
 
     <dependencies>
-        <module name="org.jboss.logging"/>
-        <module name="io.smallrye.jandex"/>
         <module name="java.sql" export="true"/> <!-- For java.sql.Date, etc. -->
+
+        <module name="io.smallrye.jandex"/>
+        <module name="org.hibernate.models.hibernate-models" services="import"/>
         <module name="org.hibernate.search.engine" export="true"/>
-        <module name="org.hibernate.commons-annotations" export="true"/>
+        <module name="org.jboss.logging"/>
     </dependencies>
 </module>

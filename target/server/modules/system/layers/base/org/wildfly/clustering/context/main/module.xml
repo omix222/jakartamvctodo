@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-clustering-context-6.0.4.Final.jar"/>
+        <resource-root path="wildfly-clustering-context-10.0.7.Final.jar"/>
     </resources>
 
     <dependencies>
@@ -19,6 +19,6 @@
         <!-- Loads batching contextualizer -->
         <module name="org.wildfly.clustering.cache.infinispan.common" services="import" optional="true"/>
         <module name="org.jboss.threads"/>
-        <module name="org.wildfly.common"/>
+        <module name="org.wildfly.clustering.function"/>
     </dependencies>
 </module>

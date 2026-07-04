@@ -13,7 +13,7 @@
     </exports>
 
     <resources>
-        <resource-root path="wildfly-platform-mbean-28.0.1.Final.jar"/>
+        <resource-root path="wildfly-platform-mbean-32.0.0.Final.jar"/>
     </resources>
 
     <dependencies>
@@ -23,5 +23,6 @@
         <module name="org.wildfly.security.elytron-private"/>
         <module name="org.jboss.msc"/>
         <module name="org.jboss.logging"/>
+        <module name="org.jboss.as.version"/>
     </dependencies>
 </module>

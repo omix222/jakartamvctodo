@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-clustering-singleton-extension-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-clustering-singleton-extension-40.0.0.Final.jar"/>
     </resources>
 
     <dependencies>
@@ -26,6 +26,10 @@
         <module name="org.jboss.msc"/>
         <module name="org.jboss.staxmapper"/>
         <module name="org.jboss.vfs"/>
+        <!-- For resolving socket binding preferences -->
+        <module name="org.jgroups"/>
+        <module name="org.wildfly.clustering.function"/>
+        <module name="org.wildfly.clustering.infinispan.embedded.service"/>
         <module name="org.wildfly.clustering.server.api"/>
         <module name="org.wildfly.clustering.server.service"/>
         <module name="org.wildfly.clustering.service"/>

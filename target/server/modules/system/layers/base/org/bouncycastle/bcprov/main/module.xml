@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="bcprov-jdk18on-1.80.jar"/>
+        <resource-root path="bcprov-jdk18on-1.84.jar"/>
     </resources>
     <provides>
         <service name="java.security.Provider">

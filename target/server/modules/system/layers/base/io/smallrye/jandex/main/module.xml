@@ -11,7 +11,7 @@
     <main-class name="org.jboss.jandex.Main"/>
 
     <resources>
-        <resource-root path="jandex-3.2.7.jar"/>
+        <resource-root path="jandex-3.5.3.jar"/>
     </resources>
 
     <dependencies>

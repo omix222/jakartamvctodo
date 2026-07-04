@@ -5,7 +5,7 @@
   -->
 <module name="com.fasterxml.jackson.core.jackson-core" xmlns="urn:jboss:module:1.9">
      <resources>
-        <resource-root path="jackson-core-2.18.3.jar"/>
+        <resource-root path="jackson-core-2.21.3.jar"/>
     </resources>
 
     <dependencies>

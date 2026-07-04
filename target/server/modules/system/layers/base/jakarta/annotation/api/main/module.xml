@@ -6,6 +6,6 @@
 <module name="jakarta.annotation.api" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="jakarta.annotation-api-2.1.1.jar"/>
+        <resource-root path="jakarta.annotation-api-3.0.0.jar"/>
     </resources>
 </module>

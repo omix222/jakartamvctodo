@@ -28,8 +28,9 @@ mvn clean verify
 
 ## バージョン制約（重要）
 
-- **Jakarta MVC 2.1 + Eclipse Krazo 3.0.1 + krazo-thymeleaf 3.0.0（EE 10 世代）で固定**。Krazo 4.0（MVC 3.0 / EE 11）が存在するが、Thymeleaf 拡張（`org.eclipse.krazo.ext:krazo-thymeleaf`）が 4.0 系で未リリースのため揃えられない。上げる場合は 3 つセットで互換性を確認すること。
-- WildFly は `pom.xml` の `version.wildfly` で指定（Galleon feature-pack）。Jakarta MVC は WildFly 標準非搭載のため、Krazo を WAR に同梱している。
+- **Jakarta MVC 3.0.0 + Eclipse Krazo 4.0.1（EE 11 世代）+ krazo-thymeleaf 3.0.0** の構成。Thymeleaf 拡張（`org.eclipse.krazo.ext:krazo-thymeleaf`）は 4.x が未リリースのため **3.0.0 を流用**しており、pom.xml で旧 `krazo-core` / `jakarta.mvc-api` 2.1 を exclusion している。この exclusion を消すと新旧クラスが混在するので注意。4.x の拡張がリリースされたら移行すること（E2E テストが互換性リグレッションを検知する）。
+- WildFly は `pom.xml` の `version.wildfly` で指定（Galleon feature-pack、現在 40.0.0.Final / Hibernate ORM 7）。Jakarta MVC は WildFly 標準非搭載のため、Krazo を WAR に同梱している。
+- Maven Central の search.maven.org はインデックスが古いことがある。バージョン存在確認は `mvn dependency:get -Dartifact=G:A:V:pom` が確実。
 
 ## アーキテクチャ
 

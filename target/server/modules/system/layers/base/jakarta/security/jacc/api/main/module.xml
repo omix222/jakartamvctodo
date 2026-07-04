@@ -7,7 +7,7 @@
 
     <resources>
         <!--<artifact name="${org.jboss.spec.javax.security.jacc:jboss-jacc-api_1.5_spec}"/>-->
-        <resource-root path="jakarta.authorization-api-2.1.0.jar"/>
+        <resource-root path="jakarta.authorization-api-3.0.0.jar"/>
     </resources>
 
     <dependencies>

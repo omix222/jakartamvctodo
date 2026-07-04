@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="jboss-metadata-web-16.0.0.Final.jar"/>
+        <resource-root path="jboss-metadata-web-17.1.0.jar"/>
     </resources>
 
     <dependencies>

@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="narayana-jts-idlj-7.2.1.Final.jar"/>
+        <resource-root path="narayana-jts-idlj-7.3.4.Final.jar"/>
     </resources>
 
     <dependencies>
@@ -53,7 +53,7 @@
                 <include path="org.jboss.as.txn.integration"/>
             </imports>
         </module>
-        <!-- For the ContextPropagationAsyncHandler used with the context propagation feature pack -->
+        <!-- For the ContextPropagationAsyncHandler used with the context propagation feature-pack -->
         <module name="org.wildfly.reactive.dep.jts" services="import" optional="true"/>
     </dependencies>
 </module>

@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="infinispan-cachestore-remote-15.1.7.Final.jar"/>
+        <resource-root path="infinispan-cachestore-remote-16.0.11.jar"/>
     </resources>
 
     <dependencies>

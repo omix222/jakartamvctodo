@@ -6,7 +6,7 @@
 <module name="org.wildfly.http-client.transaction" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="wildfly-http-transaction-client-2.1.0.Final.jar"/>
+        <resource-root path="wildfly-http-transaction-client-2.1.4.Final.jar"/>
     </resources>
 
     <dependencies>

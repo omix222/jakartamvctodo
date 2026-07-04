@@ -5,7 +5,7 @@
   -->
 <module name="io.undertow.servlet" xmlns="urn:jboss:module:1.9">
     <resources>
-        <resource-root path="undertow-servlet-2.3.18.Final.jar"/>
+        <resource-root path="undertow-servlet-2.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

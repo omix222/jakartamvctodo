@@ -10,7 +10,7 @@
 
     <resources>
         <resource-root path="lib"/>
-        <resource-root path="netty-transport-classes-epoll-4.1.119.Final.jar"/>
+        <resource-root path="netty-transport-classes-epoll-4.1.133.Final.jar"/>
     </resources>
 
     <dependencies>

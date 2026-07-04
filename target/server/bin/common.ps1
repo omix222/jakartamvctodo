@@ -254,7 +254,9 @@ Param(
   	$PROG_ARGS += "-Dlogging.configuration=file:$logFileProperties"
   }
   $PROG_ARGS += "-Djboss.home.dir=$JBOSS_HOME"
-  $PROG_ARGS += "-Djboss.server.base.dir=$global:JBOSS_BASE_DIR"
+  if (-not($SERVER_OPTS -match "-Djboss.server.base.dir")) {
+    $PROG_ARGS += "-Djboss.server.base.dir=$global:JBOSS_BASE_DIR"
+  }
   $PROG_ARGS += "-Djboss.server.config.dir=$global:JBOSS_CONFIG_DIR"
 
   if ($GC_LOG -eq $true){
@@ -262,12 +264,12 @@ Param(
     if ($PROG_ARGS -notmatch "-Xlog:?gc"){
         Rotate-GC-Logs
 
-        & $JAVA -Xverbosegclog:"$JBOSS_LOG_DIR\gc.log" java.se -version >$null 2>&1
+        & $JAVA -Xverbosegclog:"$JBOSS_LOG_DIR\gc.log" -version >$null 2>&1
         if ($LastExitCode -eq 0){
-            $PROG_ARGS += "-Xverbosegclog:`\`"$JBOSS_LOG_DIR\gc.log`\`""
+            $PROG_ARGS += "-Xverbosegclog:$JBOSS_LOG_DIR\gc.log"
         }elseif ($MODULAR_JDK -eq $true)
         {
-            $PROG_ARGS += "-Xlog:gc*:file=`\`"$JBOSS_LOG_DIR\gc.log`\`":time,uptimemillis:filecount=5,filesize=3M"
+            $PROG_ARGS += "-Xlog:gc*:file=`"`"`"$JBOSS_LOG_DIR\gc.log`"`"`":time,uptimemillis:filecount=5,filesize=3M"
         } else {
             $PROG_ARGS += "-verbose:gc"
             $PROG_ARGS += "-XX:+PrintGCDetails"

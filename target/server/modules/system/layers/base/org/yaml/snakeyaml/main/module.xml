@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="snakeyaml-2.4.jar"/>
+        <resource-root path="snakeyaml-2.6.jar"/>
     </resources>
 
     <dependencies>

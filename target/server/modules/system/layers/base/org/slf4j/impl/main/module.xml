@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="slf4j-jboss-logmanager-2.0.1.Final.jar"/>
+        <resource-root path="slf4j-jboss-logmanager-2.0.2.Final.jar"/>
     </resources>
 
     <dependencies>

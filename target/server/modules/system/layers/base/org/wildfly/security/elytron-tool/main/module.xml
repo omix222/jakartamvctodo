@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-elytron-tool-2.6.4.Final.jar"/>
+        <resource-root path="wildfly-elytron-tool-2.9.0.Final.jar"/>
     </resources>
 
     <main-class name="org.wildfly.security.tool.ElytronTool"/>

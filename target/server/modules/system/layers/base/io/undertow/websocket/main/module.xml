@@ -9,7 +9,7 @@
     </properties>
 
     <resources>
-        <resource-root path="undertow-websockets-jsr-2.3.18.Final.jar"/>
+        <resource-root path="undertow-websockets-2.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

@@ -14,7 +14,9 @@
     </exports>
 
     <resources>
-        <resource-root path="wildfly-jpa-36.0.1.Final.jar"/>
+        <resource-root path="wildfly-jpa-40.0.0.Final.jar"/>
+        <resource-root path="wildfly-jpa-container-32-40.0.0.Final.jar"/>
+        <resource-root path="persistence-cdi-extension-40.0.0.Final.jar"/>
     </resources>
 
     <dependencies>

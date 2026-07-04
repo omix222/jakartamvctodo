@@ -10,7 +10,7 @@
     </properties>
 
     <resources>
-        <resource-root path="wildfly-openssl-java-2.2.5.Final.jar"/>
+        <resource-root path="wildfly-openssl-java-2.3.0.Final.jar"/>
     </resources>
 
     <dependencies>

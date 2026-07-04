@@ -9,8 +9,8 @@
     </properties>
 
     <resources>
-        <resource-root path="org.eclipse.jgit-6.10.0.202406032230-r.jar"/>
-        <resource-root path="org.eclipse.jgit.ssh.apache-6.10.0.202406032230-r.jar"/>
+        <resource-root path="org.eclipse.jgit-7.6.0.202603022253-r.jar"/>
+        <resource-root path="org.eclipse.jgit.ssh.apache-7.6.0.202603022253-r.jar"/>
     </resources>
 
     <dependencies>

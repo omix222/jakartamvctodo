@@ -12,7 +12,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>21</maven.compiler.release>
-        <version.wildfly>36.0.1.Final</version.wildfly>
+        <version.wildfly>40.0.0.Final</version.wildfly>
         <version.wildfly.maven.plugin>5.1.2.Final</version.wildfly.maven.plugin>
         <version.playwright>1.52.0</version.playwright>
         <version.junit>5.12.2</version.junit>
@@ -22,24 +22,35 @@
         <dependency>
             <groupId>jakarta.platform</groupId>
             <artifactId>jakarta.jakartaee-api</artifactId>
-            <version>10.0.0</version>
+            <version>11.0.0</version>
             <scope>provided</scope>
         </dependency>
         <!-- Jakarta MVC (WildFly 標準非搭載のため WAR に同梱) -->
         <dependency>
             <groupId>jakarta.mvc</groupId>
             <artifactId>jakarta.mvc-api</artifactId>
-            <version>2.1.0</version>
+            <version>3.0.0</version>
         </dependency>
         <dependency>
             <groupId>org.eclipse.krazo</groupId>
             <artifactId>krazo-resteasy</artifactId>
-            <version>3.0.1</version>
+            <version>4.0.1</version>
         </dependency>
+        <!-- Thymeleaf 拡張は 4.x 未リリースのため 3.0.0 を流用 (旧 krazo/mvc-api を除外) -->
         <dependency>
             <groupId>org.eclipse.krazo.ext</groupId>
             <artifactId>krazo-thymeleaf</artifactId>
             <version>3.0.0</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.eclipse.krazo</groupId>
+                    <artifactId>krazo-core</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>jakarta.mvc</groupId>
+                    <artifactId>jakarta.mvc-api</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
         <!-- E2E テスト (mvn verify で integration-test フェーズに実行) -->
         <dependency>

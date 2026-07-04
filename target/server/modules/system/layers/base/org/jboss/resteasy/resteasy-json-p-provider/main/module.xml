@@ -6,7 +6,7 @@
 <module name="org.jboss.resteasy.resteasy-json-p-provider" xmlns="urn:jboss:module:1.9">
 
     <resources>
-        <resource-root path="resteasy-json-p-provider-6.2.12.Final.jar"/>
+        <resource-root path="resteasy-json-p-provider-7.0.2.Final.jar"/>
     </resources>
 
     <dependencies>

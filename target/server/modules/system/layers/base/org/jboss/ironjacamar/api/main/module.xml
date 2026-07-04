@@ -9,9 +9,9 @@
     </properties>
 
     <resources>
-        <resource-root path="ironjacamar-common-api-3.0.13.Final.jar"/>
-        <resource-root path="ironjacamar-common-spi-3.0.13.Final.jar"/>
-        <resource-root path="ironjacamar-core-api-3.0.13.Final.jar"/>
+        <resource-root path="ironjacamar-common-api-3.0.19.Final.jar"/>
+        <resource-root path="ironjacamar-common-spi-3.0.19.Final.jar"/>
+        <resource-root path="ironjacamar-core-api-3.0.19.Final.jar"/>
     </resources>
 
     <dependencies>

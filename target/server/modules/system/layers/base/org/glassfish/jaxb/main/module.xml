@@ -12,15 +12,15 @@
     <resources>
         <resource-root path="istack-commons-runtime-4.1.2.jar"/>
         <resource-root path="istack-commons-tools-4.1.2.jar"/>
-        <resource-root path="rngom-4.0.5.jar"/>
-        <resource-root path="relaxng-datatype-4.0.5.jar"/>
-        <resource-root path="codemodel-4.0.5.jar"/>
-        <resource-root path="jaxb-jxc-4.0.5.jar"/>
-        <resource-root path="jaxb-runtime-4.0.5.jar"/>
-        <resource-root path="jaxb-core-4.0.5.jar"/>
-        <resource-root path="jaxb-xjc-4.0.5.jar"/>
-        <resource-root path="xsom-4.0.5.jar"/>
-        <resource-root path="txw2-4.0.5.jar"/>
+        <resource-root path="rngom-4.0.8.jar"/>
+        <resource-root path="relaxng-datatype-4.0.8.jar"/>
+        <resource-root path="codemodel-4.0.8.jar"/>
+        <resource-root path="jaxb-jxc-4.0.8.jar"/>
+        <resource-root path="jaxb-runtime-4.0.8.jar"/>
+        <resource-root path="jaxb-core-4.0.8.jar"/>
+        <resource-root path="jaxb-xjc-4.0.8.jar"/>
+        <resource-root path="xsom-4.0.8.jar"/>
+        <resource-root path="txw2-4.0.8.jar"/>
     </resources>
 
     <dependencies>

@@ -11,7 +11,7 @@
     </properties>
 
     <resources>
-        <resource-root path="infinispan-api-15.1.7.Final.jar"/>
+        <resource-root path="infinispan-api-16.0.11.jar"/>
     </resources>
 
     <dependencies>
