@@ -1,0 +1,10 @@
+# TODO アプリ用のファイルベース H2 データソース。
+# 保存先は -Dtodo.db.path で上書き可能 (デフォルト: ~/.mvctodo/todo)。
+# Bootable JAR は一時ディレクトリに展開されるため jboss.server.data.dir は使えない。
+data-source add \
+    --name=TodoDS \
+    --jndi-name=java:jboss/datasources/TodoDS \
+    --driver-name=h2 \
+    --connection-url="jdbc:h2:file:${todo.db.path:~/.mvctodo/todo};DB_CLOSE_ON_EXIT=FALSE" \
+    --user-name=sa \
+    --password=sa
